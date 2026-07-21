@@ -58,8 +58,7 @@ What sets Karmic Kitchen apart is its focus on real-world, enterprise-ready solu
 ### **6\. How to Run Locally**
 
 1. **Clone the repository:**  
-   git clone \[https://github.com/Shawn-D-souza/karmic\_kitchen.git\](https://github.com/Shawn-D-souza/karmic\_kitchen.git)  
-   cd karmic\_kitchen
+   git clone : https://github.com/Amaresh1234q/Hackthon-project-
 
 2. **Install dependencies:**  
    npm install
